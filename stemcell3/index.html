@@ -394,7 +394,7 @@ src="https://www.facebook.com/tr?id=1484918219795205&ev=PageView&noscript=1"
   }
   .event-desc .em {
     background:#FBE1EE; color:#C43C77; font-weight:600;
-    padding:1px 5px; border-radius:5px;
+    padding:1px 5px; border-radius:5px; white-space:nowrap;
   }
   .event-price {
     flex-shrink:0; display:flex; align-items:baseline; gap:3px; color:#E24E8E;
@@ -402,6 +402,7 @@ src="https://www.facebook.com/tr?id=1484918219795205&ev=PageView&noscript=1"
   .event-price b {
     font-size:40px; font-weight:800; line-height:1; letter-spacing:-0.03em;
   }
+  .event-price.px3 b { font-size:34px; letter-spacing:-0.05em; }
   .event-price span { font-size:14px; font-weight:700; }
   .event-guide {
     margin-top:14px;
@@ -810,20 +811,20 @@ src="https://www.facebook.com/tr?id=1484918219795205&ev=PageView&noscript=1"
         <div class="event-price"><b>90</b><span>만원</span></div>
       </label>
       <label class="event-row">
-        <input type="checkbox" class="event-check" value="셀핏리프팅 체험가">
-        <div class="event-info">
-          <div class="event-name">셀핏리프팅 체험가</div>
-          <div class="event-desc">PRP20cc + 초음파레이저 <span class="em">1000샷</span></div>
-        </div>
-        <div class="event-price"><b>59</b><span>만원</span></div>
-      </label>
-      <label class="event-row">
         <input type="checkbox" class="event-check" value="셀투오 체험가">
         <div class="event-info">
           <div class="event-name">셀투오 체험가</div>
           <div class="event-desc"><span class="em">PRF(고농축줄기세포) 10cc</span><br>+ 리투오 6cc + 수면마취</div>
         </div>
         <div class="event-price"><b>79</b><span>만원</span></div>
+      </label>
+      <label class="event-row">
+        <input type="checkbox" class="event-check" value="쎌써마지 체험가">
+        <div class="event-info">
+          <div class="event-name">쎌써마지 체험가</div>
+          <div class="event-desc">PRP20cc + 써마지FLX <span class="em">300샷</span><br>수면마취 포함</div>
+        </div>
+        <div class="event-price px3"><b>124</b><span>만원</span></div>
       </label>
     </div>
     <div class="event-vat">VAT 별도</div>
